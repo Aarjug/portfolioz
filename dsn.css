@@ -1,0 +1,329 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background: rgb(87, 78, 136);
+    color: white;
+    position: sticky;
+    top: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.724);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+nav a:hover{
+   color: rgb(244, 196, 196);
+}
+.menu{
+    display: none;
+}
+
+
+/* home section */
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 70px;
+    background: rgb(122, 86, 131);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient(180deg, rgb(122, 72, 140), rgb(78, 71, 122));
+}
+.home-text h1{
+    text-align: left;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.home-text span{
+    color: rgb(215, 216, 205);
+    text-decoration: double;
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+.home-text p{
+    font-size: 25px;
+    margin: 25px 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.home-image img{
+    margin-top: 0;
+   max-width: 80%;
+   height: auto;
+   border-radius: 10px;
+}
+
+button{
+    padding: 1px 8px;
+    font-size: 15px;
+    background: rgb(125, 123, 133);
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: cursive;
+
+}
+
+/* about  */
+.about{
+    text-align: center;
+    padding: 5px 90px;
+    background: rgb(130, 73, 101);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(180deg, rgb(130, 73, 101), rgb(87, 78, 136));
+}
+.about p {
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+}
+.about h2 {
+    font-size: 60px;
+    padding: 60px;
+    text-decoration: underline;
+    color: rgb(254, 255, 229);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.616);
+}
+
+
+.skills-card{
+    color: rgb(254, 255, 229);
+    background: rgb(75,21,53);
+    text-align: center;
+    padding: 15px 0px;
+    width: 150px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.skills-card:hover{
+    background: rgb(169, 150, 161);
+    color: rgb(14, 1, 1);
+}
+
+
+/* services */
+
+.services{
+    background: rgb(75,21,53);
+    text-align: center;
+    padding: 125px 20px;
+    background: linear-gradient(90deg, rgb(75,21,53), rgb(87, 78, 136));
+}
+
+.services h2{
+    padding-bottom: 20px;
+    font-size: 60px;
+    text-decoration: underline;
+    color: rgb(172,120,163);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.631);
+}
+.service{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.service-card{
+    color: rgb(255, 252, 252);
+    background: rgb(172,120,163);
+    text-align: center;
+    padding: 70px 30px;
+    width: 300px;
+    border-radius: 12px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.353);
+}
+.service-card:hover{
+    background: rgb(148,129,144);
+    color: rgb(110,19,19);
+}
+.service h3{
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.service p{
+    font-size: 20px;
+}
+
+/* contact section */
+.contact{
+    background: rgb(58,52,91);
+    text-align: center;
+    padding: 80px 30px;
+     background: linear-gradient(360deg, rgb(58,52,91), rgb(115, 104, 178))
+}
+.contact h4{
+    padding-bottom: 20px;
+    font-size: 40px;
+    text-decoration: underline;
+    color: rgb(213, 208, 208);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.696);
+
+}
+
+.social-icon{
+    color:rgb(247, 247, 247);
+    font-size: 40px;
+    text-align: left;
+    text-shadow: 2px 2px 4px rgb(9, 1, 1);
+    transition: color 0.2s;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.ig-icon{
+    color:rgb(247, 247, 247);
+    font-size: 40px;
+    text-align: left;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+    transition: color 0.2s;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.ds-icon{
+    color:rgb(247, 247, 247);
+    font-size: 40px;
+    text-align: left;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+    transition: color 0.2s;
+    text-decoration: none;
+    margin: 0px 10px;
+}
+
+.pin-icon{
+    color:rgb(247, 247, 247);
+    font-size: 40px;
+    text-align: left;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+    transition: color 0.2s;
+    margin: 0 10px;
+    display:inline-block;
+}
+
+.social-icon:hover{
+    color: rgb(109, 130, 250);
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+
+.ig-icon:hover{
+    color : rgb(252, 91, 145);
+   border-radius: 20px 20px;
+   text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+.ds-icon:hover{
+    color:rgb(192, 130, 250);
+    text-shadow: 20px 20px 40px rgb(0, 0, 0);
+}
+
+.pin-icon:hover{
+    color:rgb(247, 45, 45);
+    text-shadow: 10px 10px 10px rgb(0, 0, 0);
+}
+form{
+    margin: 40px auto;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+}
+input{
+    font-size: 20px;
+    padding: 10px;
+    border: gray;
+    border-radius: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.socials h1{
+    color:rgb(213, 216, 197);
+    text-shadow: 1px 1px 15px black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: underline;
+
+}
+
+/* footer */
+
+footer{
+    background: rgb(87, 78, 136);
+    text-align: center;
+    padding: 10px;
+    color: black;
+    font-size: 15px;
+}
+
+
+
+
+
+
+
+/* responsive design */
+
+@media (max-width: 700px) {
+   .menu{
+    display: block;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+nav{
+  display: none;
+  flex-direction: column;
+  text-align: center;
+  position: absolute;
+  top:  40px;
+  width: 100%;
+  left: 0;
+  background: rgb(203, 202, 202);
+}
+
+nav.active{
+    display: flex;
+}
+
+/* home secton */
+   .home{
+    flex-direction: column;
+    text-align: center;
+   }
+   .home-text{
+    text-align: center;
+    padding-bottom: 20px;
+   }
+
+   .home-image{
+    text-align: center;
+   }
+
+/* services section    */
+.service{
+    flex-direction: column;
+    align-items: center;
+}
+.service-card{
+    width: 90%;
+}
+}
